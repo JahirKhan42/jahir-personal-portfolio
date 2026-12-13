@@ -32,3 +32,13 @@
 - Provider-authenticated HTTP returned 200 and correct canonical/OG plus noindex. Browser rendered homepage/profile/four projects/experience/education/certificate; desktop screenshot inspected. /admin showed the private login form, not the editor.
 - Supabase public signup disabled and Save changes completed. Admin registry remains empty pending owner password/account setup. No real authenticated upload/publish test is claimed yet.
 - Broader mobile/accessibility/performance and recovery tests remain pending. No production cutover or old-site replacement occurred.
+
+## Real owner integration — 13 December 2026
+
+- Verified confirmed owner Auth account jahirkhan8514833823@gmail.com (UUID b24278db-b3c1-41ee-abdf-1b0ff8fe72e9), then granted its authorized portfolio_admins membership. No password was read or stored in source/chat.
+- Secure browser authentication reached the real studio. Reload preserved the signed-in authorized session.
+- Uploaded the existing genuine profile photo through the actual website picker. Browser optimization converted it to WebP; UI confirmed 1 image uploaded (6 KB). Storage path b24278db-b3c1-41ee-abdf-1b0ff8fe72e9/d4b38460-929e-45e5-a93a-6eaf44a63c3c.webp. Delivery loaded at 200x200. Chooser supports multiple selection; multiple-file completion was not exercised.
+- Selected that image, saved draft and verified private preview used its real Supabase URL while public homepage retained the original /images/profile-photo.jpg. Publish confirmed success and public reload used the uploaded image without any deployment.
+- Changed heading typography to editorial in a saved draft; preview class changed while public stayed modern. Restored modern and saved, preserving the owner’s chosen design. No fabricated project/test text was published.
+- Found and fixed a mislabeled science-section toggle and replaced an unsupported decorative arrow glyph with the existing SVG icon.
+- Still pending: real unused-media deletion, full project CRUD, logout/expiry/wrong-password/non-admin browser flows, phone/keyboard/contrast/Lighthouse and recovery rehearsal. New portfolio is an isolated protected review deployment; old main/production remain unchanged.

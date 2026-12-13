@@ -122,7 +122,7 @@ export function Portfolio({
             </h1>
             <div className="hero-intro">
               <p className="intro-name">
-                Hi, I’m {p.name} <span aria-hidden="true">↗</span>
+                Hi, I’m {p.name} <ArrowUpRight size={16} aria-hidden="true" />
               </p>
               <p className="hero-role">{p.role}</p>
               <p className="muted">{p.summary}</p>

@@ -849,7 +849,7 @@ export function Studio({
                           })
                         }
                       />
-                      {titles[section.id] || "Contact"}
+                      {section.id === "science" ? "Science initiative" : titles[section.id] || "Contact"}
                     </label>
                     <input
                       className="section-title-input"

@@ -57,6 +57,7 @@ export function Portfolio({
   preview?: boolean;
 }) {
   const { profile: p, theme } = data;
+  const visible = new Set(theme.sections.filter(section => section.visible).map(section => section.id));
   return (
     <div
       className={`portfolio mode-${theme.mode} accent-${theme.accent} font-${theme.font}`}
@@ -82,9 +83,9 @@ export function Portfolio({
           <span>.</span>
         </a>
         <nav aria-label="Main navigation">
-          <a href="#projects">Work</a>
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
+          {visible.has('projects') && <a href="#projects">Work</a>}
+          {visible.has('about') && <a href="#about">About</a>}
+          {visible.has('experience') && <a href="#experience">Experience</a>}
           <a className="nav-contact" href={`mailto:${p.email}`}>
             Let’s talk <ArrowUpRight size={15} />
           </a>
@@ -92,9 +93,9 @@ export function Portfolio({
         <details className="mobile-nav">
           <summary>Menu</summary>
           <nav aria-label="Mobile navigation">
-            <a href="#projects">Work</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+            {visible.has('projects') && <a href="#projects">Work</a>}
+            {visible.has('about') && <a href="#about">About</a>}
+            <a href={`mailto:${p.email}`}>Contact</a>
             <a href="/admin">Sign in</a>
           </nav>
         </details>
@@ -127,8 +128,8 @@ export function Portfolio({
               <p className="muted">{p.summary}</p>
             </div>
             <div className="hero-actions">
-              <a className="button primary" href="#projects">
-                Explore my work <ArrowDown size={17} />
+              <a className="button primary" href={visible.has('projects') ? '#projects' : `mailto:${p.email}`}>
+                {visible.has('projects') ? 'Explore my work' : 'Let’s talk'} <ArrowDown size={17} />
               </a>
               <a className="button quiet" href={`mailto:${p.email}`}>
                 Get in touch <ArrowUpRight size={17} />

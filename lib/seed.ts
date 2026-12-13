@@ -1,0 +1,332 @@
+import type { Portfolio } from "./model";
+// Imported from the owner's existing portfolio repository. No invented achievements.
+export const seed: Portfolio = {
+  profile: {
+    heroTitle: "Curiosity.\nCraft.\nA little possibility.",
+    aboutHeading: "Thoughtful work.\nHuman perspective.",
+    scienceHeading: "Big questions.\nClearer explanations.",
+    projectIntro:
+      "A collection of things I’ve built, explored and brought to life.",
+    name: "Jahir Ali Khan",
+    brand: "JAHIR.DEV",
+    role: "AI Training Contributor | Aspiring Developer | Science Educator",
+    eyebrow: "AI TRAINING • DEVELOPMENT • SCIENCE",
+    summary:
+      "I'm an AI Training Contributor and science educator with experience in quality-focused evaluation and customer service. I build practical AI-assisted web applications while developing my skills in modern software engineering.",
+    location: "West Bengal, India",
+    email: "jahirkhan8514833823@gmail.com",
+    availability:
+      "Open to relevant opportunities in AI training, evaluation, technology, and science education.",
+    photo: "/images/profile-photo.jpg",
+    about:
+      "I'm an AI Training Contributor, aspiring developer, and science educator from West Bengal, India.\n\nMy professional background includes customer service, AI evaluation workflows, and educational content creation.\n\nI'm passionate about technology, artificial intelligence, physics, and building digital tools that solve practical problems.\n\nAlongside my professional work, I'm actively learning frontend development, Python, and modern software engineering.",
+    scienceTitle: "Science With Jahir",
+    scienceText:
+      "Science With Jahir is my science education and digital content initiative, focused on making physics, astronomy, technology, and scientific ideas accessible through visual explanations and engaging educational content.",
+  },
+  theme: {
+    mode: "dark",
+    accent: "blue",
+    font: "modern",
+    portrait: "rounded",
+    sections: [
+      {
+        id: "projects",
+        title: "Selected work",
+        visible: true,
+      },
+      {
+        id: "about",
+        title: "A little about me",
+        visible: true,
+      },
+      {
+        id: "experience",
+        title: "The journey so far",
+        visible: true,
+      },
+      {
+        id: "skills",
+        title: "What I work with",
+        visible: true,
+      },
+      {
+        id: "education",
+        title: "Learning foundations",
+        visible: true,
+      },
+      {
+        id: "certificates",
+        title: "Credentials",
+        visible: true,
+      },
+      {
+        id: "science",
+        title: "Science, made human",
+        visible: true,
+      },
+      {
+        id: "contact",
+        title: "Let’s build something.",
+        visible: true,
+      },
+    ],
+  },
+  links: [
+    {
+      id: "github",
+      label: "GitHub",
+      url: "https://github.com/JahirKhan42",
+    },
+    {
+      id: "linkedin",
+      label: "LinkedIn",
+      url: "https://www.linkedin.com/in/jahiralikhan/",
+    },
+    {
+      id: "instagram",
+      label: "Instagram",
+      url: "https://www.instagram.com/sciencewithjahir/",
+    },
+    {
+      id: "facebook",
+      label: "Facebook",
+      url: "https://www.facebook.com/share/1EcXyaju8u/",
+    },
+    {
+      id: "threads",
+      label: "Threads",
+      url: "https://www.threads.com/@sciencewithjahir",
+    },
+  ],
+  projects: [
+    {
+      id: "inboxpilot-ai",
+      title: "InboxPilot AI",
+      subtitle: "AI Productivity / Workflow Automation",
+      period: "",
+      description:
+        "InboxPilot AI is a human-controlled email assistant built around ChatGPT Work and connected Gmail workflows. It helps review inbox conversations, identify messages that need attention, and prepare draft replies while keeping the user in control.\n\nDesigned with human-in-the-loop safeguards: it never sends emails automatically, instead surfacing high-priority conversations and preparing draft suggestions for user confirmation.",
+      tags: [
+        "ChatGPT Work",
+        "Gmail Workflow",
+        "Prompt Engineering",
+        "Human-in-the-Loop",
+      ],
+      image: "/images/project-placeholders/inboxpilot.svg",
+      url: "https://chatgpt.com/s/cx_6ae9a74f54b881919147453e9725ac4c",
+      repo: "",
+    },
+    {
+      id: "quantum-clash",
+      title: "QUANTUM CLASH",
+      subtitle: "Interactive Science Game",
+      period: "",
+      description:
+        "QUANTUM CLASH is a multiplayer science strategy game designed for 2–6 players. Players join using room codes, predict experimental outcomes, and make strategic decisions using limited energy across five rounds.\n\nBuilt to combine quantum mechanics principles with tactical competitive gaming. Players balance energy budgets while attempting to predict stochastic phenomena across 5 structured rounds.",
+      tags: [
+        "Interactive Game Logic",
+        "Room-Based Multiplayer",
+        "Scientific Modeling",
+      ],
+      image: "/images/project-placeholders/quantum-clash.svg",
+      url: "https://quantum-clash-laboratory.jahirkhan8514833823.chatgpt.site/",
+      repo: "",
+    },
+    {
+      id: "examvault-ai",
+      title: "ExamVault AI",
+      subtitle: "EdTech / AI-Assisted Learning",
+      period: "",
+      description:
+        "ExamVault AI is an educational web application designed to transform class notes, PDFs, and images into organized study resources and interactive learning materials.\n\nDeveloped utilizing AI-assisted development workflows to create an intuitive study organizer that digests raw student study materials into structured revision assets.",
+      tags: ["React", "TypeScript", "Tailwind CSS", "AI-Assisted Workflow"],
+      image: "/images/project-placeholders/examvault.svg",
+      url: "https://examvault-ai.vercel.app/",
+      repo: "",
+    },
+    {
+      id: "physics-intuition-engine",
+      title: "Physics Intuition Engine",
+      subtitle: "Physics Education / AI Application",
+      period: "",
+      description:
+        "Physics Intuition Engine is an AI-assisted educational web application that helps transform physics concepts into structured explanations and creative learning content.\n\nBuilt to bridge the gap between abstract physics formulas and intuitive conceptual understanding through visual representations and stepwise explanations.",
+      tags: ["Physics Simulation UI", "Concept Modeling", "Vercel Deployment"],
+      image: "/images/project-placeholders/physics-intuition.svg",
+      url: "https://physics-intuition-engine.vercel.app/",
+      repo: "",
+    },
+  ],
+  experience: [
+    {
+      id: "fusion-cx",
+      title: "Customer Service Associate",
+      subtitle: "Fusion CX Limited",
+      period: "Started December 2024",
+      description:
+        "Customer communication and support\nHandling service-related queries\nFollowing operational workflows\nMaintaining quality and accuracy\nProfessional problem solving",
+      tags: [],
+      image: "",
+      url: "",
+      repo: "",
+    },
+    {
+      id: "outlier-aether",
+      title: "AI Training Contributor",
+      subtitle: "Outlier",
+      period: "July 2026 – September 2026",
+      description:
+        "AI response evaluation\nContent quality assessment\nFollowing evaluation rubrics\nText and audio-related annotation workflows\nRating and reviewing AI-generated outputs",
+      tags: [],
+      image: "",
+      url: "",
+      repo: "",
+    },
+    {
+      id: "science-with-jahir",
+      title: "Independent Science Content Creator",
+      subtitle: "Science With Jahir",
+      period: "Independent Initiative",
+      description:
+        "Educational science content creation\nPhysics concept explanation\nAstronomy and technology content\nVisual science storytelling\nEducational video planning",
+      tags: [],
+      image: "",
+      url: "",
+      repo: "",
+    },
+  ],
+  skills: [
+    {
+      id: "skills-0",
+      title: "AI Training & Evaluation",
+      subtitle: "",
+      period: "",
+      description:
+        "Hands-on annotation, rubric-driven rating, and multimodal assessment",
+      tags: [
+        "AI Response Evaluation",
+        "Data Annotation",
+        "Text Evaluation",
+        "Audio Evaluation",
+        "Quality Assessment",
+        "Rubric-Based Rating",
+        "Bengali Language Evaluation",
+      ],
+      image: "",
+      url: "",
+      repo: "",
+    },
+    {
+      id: "skills-1",
+      title: "Development & Technology",
+      subtitle: "",
+      period: "",
+      description:
+        "Learning-stage foundations and practical application building",
+      tags: [
+        "HTML5 & Modern CSS",
+        "JavaScript (ES6+)",
+        "Python Fundamentals",
+        "React Fundamentals",
+        "TypeScript Fundamentals",
+        "AI-Assisted Development",
+        "Git & GitHub",
+        "Vercel Deployment",
+      ],
+      image: "",
+      url: "",
+      repo: "",
+    },
+    {
+      id: "skills-2",
+      title: "Science & Creative Skills",
+      subtitle: "",
+      period: "",
+      description:
+        "Concept deconstruction and multimedia educational storytelling",
+      tags: [
+        "Science Communication",
+        "Physics Explanation",
+        "Educational Content Creation",
+        "Visual Storytelling",
+        "AI-Assisted Video Production",
+        "Content Research",
+      ],
+      image: "",
+      url: "",
+      repo: "",
+    },
+    {
+      id: "skills-3",
+      title: "Professional Skills",
+      subtitle: "",
+      period: "",
+      description: "Workplace discipline, quality assurance, and user support",
+      tags: [
+        "Customer Service",
+        "Clear Communication",
+        "Attention to Detail",
+        "Quality-Focused Work",
+        "Problem Solving",
+      ],
+      image: "",
+      url: "",
+      repo: "",
+    },
+  ],
+  education: [
+    {
+      id: "hs-2022",
+      title: "Higher Secondary (Class XII)",
+      subtitle: "West Bengal Council of Rabindra Open Schooling",
+      period: "2022",
+      description: "",
+      tags: [],
+      image: "",
+      url: "",
+      repo: "",
+    },
+    {
+      id: "vocational-2024",
+      title: "Data Entry Operator with Introduction of DTP (V2)",
+      subtitle:
+        "West Bengal State Council of Technical & Vocational Education & Skill Development",
+      period: "2024",
+      description: "",
+      tags: [],
+      image: "",
+      url: "",
+      repo: "",
+    },
+    {
+      id: "bca-gla",
+      title: "Bachelor of Computer Applications (BCA)",
+      subtitle: "GLA University",
+      period: "Academic Study",
+      description: "Discontinued / Degree not completed",
+      tags: [],
+      image: "",
+      url: "",
+      repo: "",
+    },
+  ],
+  certificates: [
+    {
+      id: "google-ai-cert",
+      title: "Google AI Professional Certificate",
+      subtitle: "Google · Coursera",
+      period: "2026",
+      description: "",
+      tags: [],
+      image: "",
+      url: "",
+      repo: "",
+    },
+  ],
+  seo: {
+    title: "Jahir Ali Khan — AI, Development & Science",
+    description:
+      "I'm an AI Training Contributor and science educator with experience in quality-focused evaluation and customer service. I build practical AI-assisted web applications while developing my skills in modern software engineering.",
+  },
+};

@@ -1,112 +1,17 @@
-# Jahir Ali Khan — Professional Personal Portfolio
+# Jahir Portfolio Studio 2.0
 
-**Live Identity:** JAHIR.DEV  
-**Professional Headline:** AI Training Contributor | Aspiring Developer | Science Educator  
-**Tech Stack:** React 19, TypeScript, Vite, Tailwind CSS v4, Motion, Lucide React
+An independent Next.js portfolio with a private, mobile-friendly editor. The owner's previous portfolio supplies the initial biography, projects and profile image. This rebuild is on a feature branch; the existing production site has not been replaced.
 
----
+## Current checkpoint
+Public site and editor implementation, Supabase migration and media integration code exist. Twelve validation/PostgreSQL policy tests, TypeScript and production build passed before final formatting. The production-dependency audit returned zero advisories. The separate free Supabase project is ACTIVE_HEALTHY, its migration is applied, RLS is enabled, initial public data contains four projects, and the security advisor returned no lints.
 
-## Overview
+Admin Auth user, live password login, actual Storage upload, visual/mobile acceptance and hosted preview remain pending. GitHub write access to this portfolio repository and Vercel team consent are required. Do not claim the live integrations passed based on local tests.
 
-This is the production-ready personal professional portfolio of **Jahir Ali Khan**. It is tailored for AI evaluation teams, recruiters, engineering peers, and science education networks.
+## Local workflow
+Node 24; npm ci; copy .env.example to .env.local; configure the portfolio Supabase URL and publishable key; npm run dev. Run npm test, npm run check and npm run build before review. This is standard Next.js App Router source, not an AI website builder.
 
-Key highlights:
-- **Authentic Representation:** Strictly truthful representation of background in customer service, AI training workflows (Outlier / Project Aether), science communication (*Science With Jahir*), and educational projects.
-- **Central Typed Configuration:** All content, projects, experience, and credentials are maintained in `src/data/portfolio.ts`.
-- **Zero Paid Services:** Standalone client-side architecture without expensive backends, databases, or third-party APIs.
-- **Production Performance & SEO:** Semantic HTML5, Schema.org Person JSON-LD, OpenGraph & Twitter cards, dynamic sitemap, and robots.txt.
+## Editing
+/admin is private. Change profile/photo, biography, projects, experience, skill groups, education, certificates, links, SEO and theme/section order in normal forms. Save draft does not publish. Publish atomically updates the public document. Public pages render on request; no content rebuild is needed.
 
----
-
-## Project Structure
-
-```text
-public/
-  images/
-    profile-placeholder.svg
-    project-placeholders/
-      inboxpilot.svg
-      quantum-clash.svg
-      examvault.svg
-      physics-intuition.svg
-  favicon.svg
-  robots.txt
-  sitemap.xml
-
-src/
-  components/
-    Navbar.tsx             # Sticky translucent navigation with active spy
-    Hero.tsx               # Hero banner with orbital composition & typography
-    About.tsx              # Biography & 4 professional focus areas
-    Experience.tsx         # Vertical career timeline
-    Skills.tsx             # 4 categorized skill groups + languages
-    Projects.tsx           # 4 featured projects with modal detail views
-    ProjectModal.tsx       # Accessible dialog for deeper project insights
-    Certifications.tsx     # Google AI Professional Certificate
-    Education.tsx          # Class XII, Vocational DTP, and BCA study note
-    ScienceCreator.tsx     # Science With Jahir educational initiative
-    SocialMedia.tsx        # Find Me Across the Web with 5 social cards
-    Contact.tsx            # Mailto, copy-to-clipboard, GitHub & compact social row
-    Footer.tsx             # Copyright, links, and back-to-top action
-    ScrollProgress.tsx     # Top scroll progress bar
-  data/
-    portfolio.ts           # Central typed content configuration
-  App.tsx
-  main.tsx
-  index.css
-
-index.html
-package.json
-tsconfig.json
-vite.config.ts
-README.md
-```
-
----
-
-## Local Development
-
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-2. **Run local development server:**
-   ```bash
-   npm run dev
-   ```
-   Open `http://localhost:3000` in your browser.
-
-3. **Verify TypeScript & build:**
-   ```bash
-   npm run build
-   ```
-
-4. **Preview production build:**
-   ```bash
-   npm run preview
-   ```
-
----
-
-## Deployment to Vercel
-
-This repository is optimized for one-click deployment on [Vercel](https://vercel.com):
-
-1. Push your repository to GitHub.
-2. In the Vercel dashboard, click **"Add New Project"** and import this repository.
-3. Vercel will automatically detect **Vite**:
-   - **Framework Preset:** `Vite`
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-   - **Install Command:** `npm install`
-4. Click **Deploy**. No environment variables are required.
-
----
-
-## Customizing Content
-
-To customize or update any text, links, or projects, simply edit `src/data/portfolio.ts`.
-To replace project screenshots or the profile photo:
-- Place your photo at `public/images/profile-placeholder.svg` (or add a `.jpg`/`.png` and update `profileImage` in `src/data/portfolio.ts`).
-- Update `resumeUrl` with your uploaded PDF path (e.g. `/resume.pdf`).
+## Documentation
+Read AGENTS.md, ARCHITECTURE.md, DATABASE.md, SECURITY.md, API.md, DESIGN_SYSTEM.md, DEPLOYMENT.md, ADMIN_USER_GUIDE.md and docs/QA_STATUS.md.

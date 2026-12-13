@@ -22,3 +22,9 @@ No automated keepalive is created to evade inactivity rules. No purchases/automa
 ## Deployed preview checkpoint
 
 Owner resolved GitHub/Vercel access. Isolated project prj_RSRDxfnbE6IFi8brEsjPLJ5DM1bL uses Node 24 and Mumbai functions. READY deployment dpl_234cZSjZW9UhKcdmb1v1aJgXvVsu serves https://jahir-portfolio-studio-sciencewithjahir.vercel.app. This is the production environment of a NEW review project, not a cutover of the old portfolio. SITE_INDEXABLE is false. Default Deployment Protection stays enabled; use authorized temporary share links and never commit their tokens. Original Vercel project prj_5AMtfpS2BtJINHb4pNJ0vOmk5IXU is untouched.
+
+## Short review URL — 13 December 2026
+
+Owner requested and approved jahiralikhan.vercel.app. Added the free Vercel subdomain to the isolated portfolio project; provider returned verified=true. New primary review origin: https://jahiralikhan.vercel.app; admin: /admin. SITE_URL updated in all configured environments. Default Deployment Protection and SITE_INDEXABLE=false remain in place. The prior long review alias remains attached so existing review links are not intentionally broken. Host-only admin cookies require signing in again on the new hostname. No purchased domain, registrar/DNS change, main merge or old production-site replacement was performed.
+
+The environment-only update rebuilds the already validated source at 289dbb8fde9ba852c4b00ed5f8e7acd650a6b177 as deployment dpl_CtVoJhxiCQ2uxALrE7685kZzGQ6j. For rollback restore SITE_URL to the former long review origin and redeploy; the former alias is retained. Keep share-link tokens out of source.

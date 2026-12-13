@@ -1,4 +1,9 @@
-# QA checkpoint — 13 December 2026
+# QA — 13 December 2026
+
+## Current result
+The isolated portfolio studio has verified owner login, real optimized profile-image upload, draft/public isolation, theme draft preview and publication without redeployment. Anonymous content/media routes return 401 with no-store and noindex. Main and old production remain unchanged. Historical setup blockers below have been resolved where noted. Phone/accessibility/performance, full CRUD, logout/expiry and recovery tests remain pending.
+
+## Historical setup checkpoint
 
 ## Completed
 - Actual tool access: Node v24.24.0, npm 11.21.3 and Git 2.56.1.
@@ -42,3 +47,11 @@
 - Changed heading typography to editorial in a saved draft; preview class changed while public stayed modern. Restored modern and saved, preserving the owner’s chosen design. No fabricated project/test text was published.
 - Found and fixed a mislabeled science-section toggle and replaced an unsupported decorative arrow glyph with the existing SVG icon.
 - Still pending: real unused-media deletion, full project CRUD, logout/expiry/wrong-password/non-admin browser flows, phone/keyboard/contrast/Lighthouse and recovery rehearsal. New portfolio is an isolated protected review deployment; old main/production remain unchanged.
+
+## Final checked release
+
+- Source b6fb8924067b256cde51b098bcc174298554ed21 passed GitHub runs 49127963070 and 49127956501. Vercel deployment dpl_GLUbmxsNXb6G6gZ8bQPoAKQp6n3a reached READY.
+- Browser reload after code deployment preserved the authorized session; corrected Science initiative checkbox label is visible.
+- Supabase draft revision 5 and public revision 3 contain identical content after restoring the requested modern theme. The genuine uploaded profile photo is retained and published.
+- Actual app-level unauthenticated GET /api/content and /api/media returned 401, Cache-Control no-store, X-Robots-Tag noindex,nofollow. Project detail returned 200, sitemap 200, unknown route 404, robots disallowed indexing of the review site.
+- The temporary review link requires renewal after expiry or Vercel sign-in. It is not an API credential and its token is not committed. No old-site cutover, paid upgrade or production acceptance is implied.

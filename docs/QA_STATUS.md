@@ -23,3 +23,12 @@
 - Actual anonymous Supabase HTTP reads: published table 200 with one row; private draft/admin reads 401; unauthorized public-table insert 401. No private Auth credential was used.
 - Final formatting recheck: 12 tests, TypeScript and build passed.
 - Vercel team consent is still pending; no hosted preview yet.
+
+## Hosted preview verification
+
+- Earlier GitHub/Vercel access blockers are resolved. Source is in rebuild/admin-portfolio; draft PR https://github.com/JahirKhan42/jahir-personal-portfolio/pull/1. Main is unchanged.
+- CI first failed due to missing optional platform-native packages. Regenerated lockfile from a clean dependency state; actual npm ci, 12 tests, TypeScript and build passed. GitHub runs 49126307572 and 49126302126 passed on 0b9acf646b4e4368a218f0cf4de0ef4bc7883e5e.
+- Isolated Vercel deployment dpl_234cZSjZW9UhKcdmb1v1aJgXvVsu is READY without alias error. The first queued build was canceled to correct SITE_URL before deployment.
+- Provider-authenticated HTTP returned 200 and correct canonical/OG plus noindex. Browser rendered homepage/profile/four projects/experience/education/certificate; desktop screenshot inspected. /admin showed the private login form, not the editor.
+- Supabase public signup disabled and Save changes completed. Admin registry remains empty pending owner password/account setup. No real authenticated upload/publish test is claimed yet.
+- Broader mobile/accessibility/performance and recovery tests remain pending. No production cutover or old-site replacement occurred.

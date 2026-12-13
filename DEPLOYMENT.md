@@ -18,3 +18,7 @@ Free-tier references checked 13 December 2026:
 - https://supabase.com/docs/guides/auth/server-side/creating-a-client
 
 No automated keepalive is created to evade inactivity rules. No purchases/automatic paid upgrades are authorized. Provider plan/usage must be monitored; zero cost is a target within quotas, not an uptime promise.
+
+## Deployed preview checkpoint
+
+Owner resolved GitHub/Vercel access. Isolated project prj_RSRDxfnbE6IFi8brEsjPLJ5DM1bL uses Node 24 and Mumbai functions. READY deployment dpl_234cZSjZW9UhKcdmb1v1aJgXvVsu serves https://jahir-portfolio-studio-sciencewithjahir.vercel.app. This is the production environment of a NEW review project, not a cutover of the old portfolio. SITE_INDEXABLE is false. Default Deployment Protection stays enabled; use authorized temporary share links and never commit their tokens. Original Vercel project prj_5AMtfpS2BtJINHb4pNJ0vOmk5IXU is untouched.
